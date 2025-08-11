@@ -42,7 +42,7 @@
             width: 100%;
             padding: 12px 15px;
             margin-bottom: 20px;
-            border: 2px solid #A74C3Cv;
+            border: 2px solid #A74C3C;
             border-radius: 8px;
             font-size: 1rem;
             transition: border-color 0.3s ease;
