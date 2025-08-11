@@ -21,7 +21,15 @@ class DatabaseSeeder extends Seeder
         User::factory()->create([
             'name' => 'Admin',
             'email' => 'admin@cafe.com',
-            'password' => bcrypt('admin12345'),
+            'password' => bcrypt('passwordku'),
+            'role' => 'admin'
+        ]);
+
+        User::factory()->create([
+            'name' => 'Kasir',
+            'email' => 'kasir@cafe.com',
+            'password' => bcrypt('kasir123'),
+            'role' => 'kasir'
         ]);
     }
 }
