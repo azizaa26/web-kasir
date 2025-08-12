@@ -67,7 +67,7 @@
         }
         button:hover {
             background: #A74C3C;
-            color: #333;
+            color: #fff;
         }
         .error-messages {
             background-color: #ffe1e1;
